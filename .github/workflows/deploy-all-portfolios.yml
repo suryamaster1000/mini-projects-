@@ -28,7 +28,7 @@ jobs:
       - name: Prepare website
         run: |
           mkdir public
-          cp -R janaki-ram-portfolio nali-venkata-sai-portfolio v-madhucharan-portfolio surya-neerukonda-portfolio student-portfolio-05 shaik-kareem-ahmad-ghori-portfolio student-portfolio-07 public/
+          cp -R janaki-ram-portfolio nali-venkata-sai-portfolio v-madhucharan-portfolio surya-neerukonda-portfolio student-portfolio-05 shaik-kareem-ahmad-ghori-portfolio student-portfolio-07 krishna-portfolio public/
           cp index.html public/index.html
       - name: Upload combined website
         uses: actions/upload-pages-artifact@v3
