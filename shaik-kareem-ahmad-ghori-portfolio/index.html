@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaik Kareem Ahmad Ghori | Personal Portfolio</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+        body{font-family:Arial,sans-serif;text-align:center;background:lightgray}
+        nav{background:orange;padding:15px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+        nav a{text-decoration:none;color:blanchedalmond;font-weight:bold;padding:10px}
+        nav a:hover{color:rgb(67,66,65)}
+        header{background:slategrey;color:mistyrose;padding:20px;line-height:1.8;animation:spin .5s ease-in-out}
+        header h1{margin-bottom:15px}
+        header p{margin-bottom:10px}
+        header img{width:230px;height:250px;border-radius:50px;object-fit:cover;border:5px solid mistyrose}
+        .btm{display:inline-block;background:oldlace;border-radius:15px;color:gray;padding:10px 20px;margin:15px;text-decoration:none;transition:.3s}
+        .btm:hover{transform:scale(1.05)}
+        section{padding:20px 0}
+        section>h1{margin:20px 0}
+        .card{background:slategrey;color:mistyrose;font-size:18px;padding:25px;line-height:1.8;margin:25px auto;border-radius:10px;box-shadow:0 0 10px rgba(0,0,0,.3);transition:.3s;animation:spin .5s ease-in-out;width:90%}
+        .card:hover{transform:translateY(-5px)}
+        .con{background:rgb(2,28,97);color:mintcream;padding:20px;line-height:2}
+        .con a{color:mintcream}
+        @keyframes spin{from{opacity:0;transform:translateY(-35px)}to{opacity:1;transform:translateY(0)}}
+        .skills{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:10px}
+        .skills span{display:inline-block;background:slategrey;color:mistyrose;padding:15px 20px;border-radius:10px}
+        footer{background:orange;color:rgb(67,66,65);padding:15px;line-height:1.7}
+        @media(max-width:600px){nav{gap:2px}nav a{padding:8px;font-size:13px}header h1{font-size:25px}.card{font-size:16px}}
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#home">Home</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#hobbies">Hobbies</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+    </nav>
+    <header id="home">
+        <img src="profile1.jpeg" alt="Profile Photo" onerror="this.style.display='none'">
+        <h1>Hello I am Shaik Kareem Ahmad Ghori</h1>
+        <p>B-tech student | cse(aiml)</p>
+        <p>Welcome to my Personal Portfolio Website!</p>
+        <a href="#projects" class="btm">View Projects</a><a href="#contact" class="btm">Contact Me</a>
+    </header>
+    <section id="education">
+        <h1>Educational Qualification</h1>
+        <div class="card"><h3>B-Tech</h3><p>College: NRI University, Vijayawada</p><p>Branch: CSE (AIML) student</p><p>Year: 1st semester</p></div>
+        <div class="card"><h3>Intermediate</h3><p>Branch: MPC</p><p>College: Narayana Junior College, Vijayawada</p></div>
+        <div class="card"><h3>SSC</h3><p>School: Sri Vijiya Public School</p></div>
+    </section>
+    <section id="skills"><h1>Technical skills</h1><div class="skills"><span>HTML</span><span>Python</span><span>C programming language</span><span>Problem solving</span></div></section>
+    <section id="hobbies">
+        <h1>Hobbies</h1>
+        <div class="card"><h3>Reading books</h3><p>I like reading books to acquire some knowledge.</p></div>
+        <div class="card"><h3>Programming</h3><p>I like writing code and solving real-world problems.</p></div>
+        <div class="card"><h3>Music</h3><p>I like to hear music in my leisure time.</p></div>
+    </section>
+    <section id="projects">
+        <h1>Projects</h1>
+        <div class="card"><h3>Restaurant website</h3><p>A website to display the food items and specials of a restaurant.</p></div>
+        <div class="card"><h3>Personal portfolio</h3><p>A website that tells visitors about me.</p></div>
+    </section>
+    <section id="achievements"><h1>Achievements</h1><div class="card"><h3>I got a gift for drawing</h3></div></section>
+    <section id="resume"><div class="card"><p>I am Shaik Kareem Ahmad Ghori</p><p>B-tech CSE (AIML) student</p><p>Skills: HTML, CSS, Python</p><p>Email: shaikkareem123@gmail.com</p><a href="#contact" class="btm">Contact Me</a></div></section>
+    <section id="contact">
+        <h1>Contact Me</h1>
+        <div class="con"><p>Email ID: shaikkareem123@gmail.com</p><p>Phone Number: 9966397329</p><p>Location: Islam Nagar, Challapalli, Krishna, Andhra Pradesh, India</p><a href="mailto:shaikkareem123@gmail.com">Send Email</a></div>
+    </section>
+    <footer><p>© 2026 Shaik Kareem Ahmad Ghori</p><p>Built using HTML and CSS</p></footer>
+</body>
+</html>
