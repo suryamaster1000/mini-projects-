@@ -1,451 +1,119 @@
 <!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f3ed">
+  <meta name="description" content="Portfolio of V. Madhucharan — creative technologist working across music, code and visual design.">
+  <title>V. Madhucharan — Creative Technologist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--paper:#f6f3ed;--ink:#191714;--muted:#77716a;--orange:#f26b21;--red:#d94332;--yellow:#f1c84b}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}
+    h1,h2,h3,.display{font-family:'Manrope',sans-serif}
+    .wrap{width:min(1120px,calc(100% - 44px));margin-inline:auto}
+    .eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+    .accent-rule{height:4px;width:54px;background:linear-gradient(90deg,var(--orange) 0 55%,var(--red) 55% 78%,var(--yellow) 78%)}
+    .work-card{background:#fffdfa;border:1px solid #e8e1d6;transition:transform .25s ease,box-shadow .25s ease}
+    .work-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px #30251612}
+    .tag{background:#f4eee5;border:1px solid #e8dfd2}
+    .skill-line{height:5px;background:#e9e3d9;border-radius:20px;overflow:hidden}
+    .skill-line span{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,var(--orange),var(--red))}
+    .grain{background-image:radial-gradient(#21190d0c .7px,transparent .7px);background-size:8px 8px}
+    a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+    @media(min-width:768px){.hero-title{font-size:clamp(58px,7.5vw,100px);line-height:.98;letter-spacing:-.075em}}
+    @media(max-width:767px){.hero-title{font-size:clamp(48px,14vw,76px);line-height:.98;letter-spacing:-.07em}}
+  </style>
+</head>
+<body>
+  <header class="sticky top-0 z-30 border-b border-[#e8e1d6] bg-[#f6f3ed]/90 backdrop-blur-md">
+    <div class="wrap flex h-[72px] items-center justify-between">
+      <a href="#top" class="display text-lg font-extrabold tracking-[-.06em]">V.M<span class="text-[#f26b21]">.</span></a>
+      <nav class="hidden items-center gap-9 text-sm font-semibold text-[#625c55] md:flex" aria-label="Main navigation">
+        <a class="hover:text-[#d94332]" href="#about">About</a><a class="hover:text-[#d94332]" href="#work">Selected work</a><a class="hover:text-[#d94332]" href="#skills">Skills</a><a class="hover:text-[#d94332]" href="#contact">Contact</a>
+      </nav>
+      <a href="mailto:madhucharanvuribindi@gmail.com" class="rounded-full bg-[#191714] px-5 py-2.5 text-xs font-bold text-white transition hover:bg-[#d94332]">Let's talk <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
 
-<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Sora:wght@600;700;800&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-surface-variant": "#a098b0", "primary-fixed": "#ffe6cc", "secondary-fixed": "#fff1a6", "tertiary": "#ff3b30", "error": "#ff3b30", "on-error-container": "#ffb0a8", "on-tertiary-fixed-variant": "#7a170e", "on-secondary-fixed-variant": "#665000", "surface-container-high": "#1e1e30", "inverse-on-surface": "#0a0a12", "on-primary-fixed": "#3d1600", "on-background": "#e8e0f0", "tertiary-container": "#7a170e", "tertiary-fixed": "#ffd9a8", "surface-container-highest": "#28283e", "surface": "#0f0f1a", "outline": "#5a5068", "inverse-primary": "#8f2500", "secondary-fixed-dim": "#e6b800", "on-secondary": "#1a1400", "primary-container": "#b83200", "primary": "#ff7a00", "on-tertiary": "#1a0800", "on-primary-container": "#ffe6cc", "on-primary-fixed-variant": "#8f2500", "inverse-surface": "#e8e0f0", "surface-container": "#141422", "on-primary": "#1a0800", "surface-dim": "#0f0f1a", "background": "#0a0a12", "surface-variant": "#1e1e30", "surface-container-lowest": "#0a0a12", "on-tertiary-fixed": "#1a0800", "error-container": "#3d100c", "secondary": "#ffd000", "on-secondary-container": "#fff1a6", "surface-container-low": "#111118", "on-tertiary-container": "#ffd9a8", "primary-fixed-dim": "#ffb36b", "on-secondary-fixed": "#1a1400", "on-surface": "#e8e0f0", "tertiary-fixed-dim": "#ff3b30", "surface-bright": "#1a1a2e", "secondary-container": "#665000", "on-error": "#1a0500", "outline-variant": "#302840", "surface-tint": "#ff7a00" }, borderRadius: { DEFAULT: "0.125rem", lg: "0.25rem", xl: "0.5rem", full: "0.75rem" }, fontFamily: { headline: ["Sora"], display: ["Sora"], body: ["Inter"], label: ["Space Grotesk"] } } } }</script></head><body class="bg-surface font-body text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe"><div class="h-16 px-5 flex items-center justify-between"><div class="flex items-center gap-3"><span class="text-xl font-headline font-extrabold tracking-wider uppercase text-primary drop-shadow-[0_0_8px_rgba(255,122,0,0.6)]">V. MADHUCHARAN</span></div><div class="w-8 h-8 rounded-full bg-surface-container-high border border-primary/40 flex items-center justify-center shadow-[0_0_12px_rgba(255,122,0,0.2)]"><span class="material-symbols-outlined text-primary text-[18px]">person</span></div></div></header><main class="flex flex-col relative w-full px-5 pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full gap-6">
-<!-- Hero Section -->
-<section class="flex flex-col gap-4 pt-2">
-<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-high w-fit shadow-[0_0_16px_rgba(255,122,0,0.15)]">
-<span class="w-2 h-2 rounded-full bg-primary animate-pulse shadow-[0_0_8px_currentColor]"></span>
-<span class="text-[11px] font-label font-semibold tracking-wider text-primary uppercase">Available for Collaborations &amp; Gigs</span>
-</div>
-<div class="flex flex-col gap-2">
-<h1 class="text-4xl font-headline font-extrabold tracking-tight text-on-surface">
-        CREATIVE <span class="text-primary drop-shadow-[0_0_12px_rgba(255,122,0,0.6)]">TECHNOLOGIST</span>
-</h1>
-<p class="text-sm font-body text-on-surface-variant leading-relaxed">
-        Bridging the gap between raw audio frequencies, immersive visual storytelling, and high-performance code. Operating from the neon grid.
-      </p>
-</div>
-<!-- Quick Stats Grid -->
-<div class="grid grid-cols-3 gap-3 pt-2">
-<div class="flex flex-col p-3 rounded-xl bg-surface-container shadow-[inset_0_0_12px_rgba(255,122,0,0.05)]">
-<span class="text-xs font-label text-on-surface-variant uppercase tracking-wider">Focus</span>
-<span class="text-sm font-headline font-bold text-secondary mt-1">Music &amp; Code</span>
-</div>
-<div class="flex flex-col p-3 rounded-xl bg-surface-container shadow-[inset_0_0_12px_rgba(255,122,0,0.05)]">
-<span class="text-xs font-label text-on-surface-variant uppercase tracking-wider">Vibe</span>
-<span class="text-sm font-headline font-bold text-primary mt-1">Cyberpunk</span>
-</div>
-<div class="flex flex-col p-3 rounded-xl bg-surface-container shadow-[inset_0_0_12px_rgba(255,122,0,0.05)]">
-<span class="text-xs font-label text-on-surface-variant uppercase tracking-wider">Status</span>
-<span class="text-sm font-headline font-bold text-tertiary mt-1">Online</span>
-</div>
-</div>
-</section>
-<!-- Interactive Music / Audio Player Widget -->
-<section class="flex flex-col gap-3 pt-2">
-<div class="flex items-center justify-between">
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">headphones</span>
-<h2 class="text-base font-headline font-bold uppercase tracking-wider text-on-surface">Acoustic Terminal</h2>
-</div>
-<span class="text-xs font-label text-secondary animate-pulse" id="audio-status">READY</span>
-</div>
-<div class="flex flex-col p-4 rounded-xl bg-surface-container shadow-[0_0_20px_rgba(255,122,0,0.1)] gap-4">
-<!-- Track Info -->
-<div class="flex items-center justify-between">
-<div class="flex flex-col min-w-0">
-<span class="text-sm font-headline font-bold text-on-surface truncate" id="current-track-title">Cyberpunk Synthwave 2025</span>
-<span class="text-xs font-body text-on-surface-variant">V. Madhucharan • Original Mix</span>
-</div>
-<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary shadow-[0_0_10px_rgba(255,122,0,0.2)]">
-<span class="material-symbols-outlined text-[20px]" id="track-icon" style="font-variation-settings: 'FILL' 1;">radio</span>
-</div>
-</div>
-<!-- Animated Waveform / Equalizer -->
-<div class="flex items-center justify-between h-12 px-2 bg-surface rounded-lg overflow-hidden" id="equalizer-bars">
-<div class="w-1 bg-primary rounded-full transition-all duration-150 h-3"></div>
-<div class="w-1 bg-primary rounded-full transition-all duration-150 h-8"></div>
-<div class="w-1 bg-secondary rounded-full transition-all duration-150 h-5"></div>
-<div class="w-1 bg-primary rounded-full transition-all duration-150 h-10"></div>
-<div class="w-1 bg-secondary rounded-full transition-all duration-150 h-6"></div>
-<div class="w-1 bg-primary rounded-full transition-all duration-150 h-9"></div>
-<div class="w-1 bg-tertiary rounded-full transition-all duration-150 h-4"></div>
-<div class="w-1 bg-primary rounded-full transition-all duration-150 h-7"></div>
-<div class="w-1 bg-secondary rounded-full transition-all duration-150 h-11"></div>
-<div class="w-1 bg-primary rounded-full transition-all duration-150 h-5"></div>
-<div class="w-1 bg-tertiary rounded-full transition-all duration-150 h-8"></div>
-<div class="w-1 bg-primary rounded-full transition-all duration-150 h-3"></div>
-</div>
-<!-- Progress bar -->
-<div class="flex flex-col gap-1">
-<div class="w-full h-1.5 bg-surface rounded-full overflow-hidden cursor-pointer" id="progress-container">
-<div class="w-1/3 h-full bg-gradient-to-r from-primary to-secondary rounded-full relative" id="progress-bar"></div>
-</div>
-<div class="flex justify-between text-[10px] font-label text-on-surface-variant">
-<span id="current-time">1:12</span>
-<span id="total-time">3:45</span>
-</div>
-</div>
-<!-- Controls -->
-<div class="flex items-center justify-between pt-1">
-<div class="flex items-center gap-2">
-<button class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface hover:text-primary transition-colors" id="btn-prev">
-<span class="material-symbols-outlined text-[18px]">skip_previous</span>
-</button>
-<button class="w-12 h-12 rounded-xl bg-primary text-on-primary flex items-center justify-center shadow-[0_0_16px_rgba(255,122,0,0.4)] hover:scale-105 transition-transform" id="btn-play">
-<span class="material-symbols-outlined text-[24px]" id="play-icon" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
-</button>
-<button class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface hover:text-primary transition-colors" id="btn-next">
-<span class="material-symbols-outlined text-[18px]">skip_next</span>
-</button>
-</div>
-<!-- Track Switcher Pills -->
-<div class="flex gap-1.5 overflow-x-auto max-w-[180px]">
-<button class="track-pill px-2 py-1 rounded bg-primary text-on-primary text-[10px] font-label uppercase tracking-wider shrink-0" data-track="0">Synth 2025</button>
-<button class="track-pill px-2 py-1 rounded bg-surface-container-high text-on-surface-variant text-[10px] font-label uppercase tracking-wider shrink-0" data-track="1">Neon Nights</button>
-<button class="track-pill px-2 py-1 rounded bg-surface-container-high text-on-surface-variant text-[10px] font-label uppercase tracking-wider shrink-0" data-track="2">Tokyo Bounce</button>
-</div>
-</div>
-</div>
-</section>
-<!-- Interactive Project Showcase with Category Filter Tabs -->
-<section class="flex flex-col gap-3 pt-2">
-<div class="flex items-center justify-between">
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">code</span>
-<h2 class="text-base font-headline font-bold uppercase tracking-wider text-on-surface">Featured Works</h2>
-</div>
-<span class="text-xs font-label text-on-surface-variant">Tap to inspect</span>
-</div>
-<!-- Filter Tabs -->
-<div class="flex gap-2 overflow-x-auto pb-1">
-<button class="filter-tab px-3 py-1.5 rounded-lg bg-primary text-on-primary text-xs font-label uppercase tracking-wider font-semibold shadow-[0_0_10px_rgba(255,122,0,0.3)]" data-filter="all">All</button>
-<button class="filter-tab px-3 py-1.5 rounded-lg bg-surface-container text-on-surface-variant text-xs font-label uppercase tracking-wider font-semibold hover:text-on-surface" data-filter="music">Music &amp; Audio</button>
-<button class="filter-tab px-3 py-1.5 rounded-lg bg-surface-container text-on-surface-variant text-xs font-label uppercase tracking-wider font-semibold hover:text-on-surface" data-filter="code">Code &amp; Dev</button>
-<button class="filter-tab px-3 py-1.5 rounded-lg bg-surface-container text-on-surface-variant text-xs font-label uppercase tracking-wider font-semibold hover:text-on-surface" data-filter="visuals">Visuals</button>
-</div>
-<!-- Project Cards Grid -->
-<div class="flex flex-col gap-3" id="project-grid">
-<!-- Project 1 -->
-<div class="project-card flex flex-col rounded-xl bg-surface-container overflow-hidden shadow-[0_0_15px_rgba(0,0,0,0.5)] transition-all duration-300" data-category="code">
-<div class="h-36 w-full bg-cover bg-center relative" data-alt="A dark cyberpunk coding interface glowing with hot pink and electric cyan code syntax, neon lights reflecting on a glass screen, high-tech programming environment, futuristic software design, 4k resolution." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAAkdrP5Np15C9kCEAsQoCkJf7F-Uv-NqUs6XCI6nal10DOJ2ukR6mrD4rGuHtBOPbgJIvcEGY86AonzFS_UQZ6bW59XXB9WlvHjr7-HSY54pG7S6edtWXqmBm6BtoWLMQjs3MR9IbnZuHN2II-EzCPo3wmb3zjFRf8T0Me3BDhvXaibyKlNld6vcDz0gq_kh_f7Oq748BMrC2AmC1JZRh8omD_J8cdvNe7jcC72gs')">
-<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
-<span class="absolute top-3 left-3 px-2 py-0.5 rounded bg-surface/80 backdrop-blur-md text-[10px] font-label text-secondary uppercase tracking-widest">Code &amp; Dev</span>
-</div>
-<div class="flex flex-col p-4 gap-2">
-<h3 class="text-base font-headline font-bold text-on-surface">Neural Web OS</h3>
-<p class="text-xs font-body text-on-surface-variant line-clamp-2">A futuristic browser-based operating system built with modern vanilla web components and cyberpunk aesthetics.</p>
-<div class="flex items-center justify-between pt-2">
-<div class="flex gap-1.5">
-<span class="px-2 py-0.5 rounded bg-surface-container-high text-[10px] font-label text-primary">React</span>
-<span class="px-2 py-0.5 rounded bg-surface-container-high text-[10px] font-label text-secondary">Tailwind</span>
-</div>
-<button class="text-xs font-label text-primary hover:text-primary-fixed flex items-center gap-1">
-<span>View Source</span>
-<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
-</button>
-</div>
-</div>
-</div>
-<!-- Project 2 -->
-<div class="project-card flex flex-col rounded-xl bg-surface-container overflow-hidden shadow-[0_0_15px_rgba(0,0,0,0.5)] transition-all duration-300" data-category="music">
-<div class="h-36 w-full bg-cover bg-center relative" data-alt="An abstract audio mixing console glowing in hot pink and vibrant turquoise neon lights, sound waves vibrating in digital space, electronic music production studio at night, moody cinematic lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC3dhAYAE3L3cSUrGdGrtj0GrWV45wLcVE4UQ796amxhEdC8GS-PKalZb9qQxufVvGOzHxlCUCLfhhCwHF-tSSQ_w_hsk7Tg82hhzqgYnahgS-PDXeQM2Uq2pZR5eioF-MyLm7v2naJC6FlxYGj7upBrg8o50GpA0eTZke6E0kRoH8yWce5AEaiO3bl2Tnc01vKMtHLB_uUiXpettgUsIdUU41qsukAwtza9WRHswY')">
-<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
-<span class="absolute top-3 left-3 px-2 py-0.5 rounded bg-surface/80 backdrop-blur-md text-[10px] font-label text-primary uppercase tracking-widest">Music &amp; Audio</span>
-</div>
-<div class="flex flex-col p-4 gap-2">
-<h3 class="text-base font-headline font-bold text-on-surface">Tokyo Drift EP</h3>
-<p class="text-xs font-body text-on-surface-variant line-clamp-2">A 4-track electronic synthwave EP capturing the nocturnal energy of futuristic Tokyo streets.</p>
-<div class="flex items-center justify-between pt-2">
-<div class="flex gap-1.5">
-<span class="px-2 py-0.5 rounded bg-surface-container-high text-[10px] font-label text-primary">Ableton</span>
-<span class="px-2 py-0.5 rounded bg-surface-container-high text-[10px] font-label text-tertiary">SoundCloud</span>
-</div>
-<button class="text-xs font-label text-primary hover:text-primary-fixed flex items-center gap-1">
-<span>Listen Now</span>
-<span class="material-symbols-outlined text-[14px]">headphones</span>
-</button>
-</div>
-</div>
-</div>
-<!-- Project 3 -->
-<div class="project-card flex flex-col rounded-xl bg-surface-container overflow-hidden shadow-[0_0_15px_rgba(0,0,0,0.5)] transition-all duration-300" data-category="visuals">
-<div class="h-36 w-full bg-cover bg-center relative" data-alt="Futuristic graphic design branding elements displayed on a dark futuristic screen, neon magenta typography and cyan geometric patterns, sleek cyberpunk poster art aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCB-_VE1_Tisohpn_hOCJrfbZ9oqlAyPHvL37uLDfFcMbz8WazzFKwu5TAITFHgEi2-YHGQv384RtZ4mhccm-JfUlYkibOnVcc1E1tCkmDZioVmCktc0YbjohYiH_qsqJ0QR09wEj2OJ0gscbkZ6Q_WLoWbnEOSSMrb0mqDT5IcHlDnrIFznnf7mM7yrXJqZmhn_-KPhDEt42wSFAIPtTkmiM1Zex5F5I0L8VYOHZw')">
-<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
-<span class="absolute top-3 left-3 px-2 py-0.5 rounded bg-surface/80 backdrop-blur-md text-[10px] font-label text-tertiary uppercase tracking-widest">Visuals</span>
-</div>
-<div class="flex flex-col p-4 gap-2">
-<h3 class="text-base font-headline font-bold text-on-surface">Neon Tokyo Brand Identity</h3>
-<p class="text-xs font-body text-on-surface-variant line-clamp-2">Complete visual system, custom typography layouts, and motion graphics for an underground cyberpunk event.</p>
-<div class="flex items-center justify-between pt-2">
-<div class="flex gap-1.5">
-<span class="px-2 py-0.5 rounded bg-surface-container-high text-[10px] font-label text-secondary">Figma</span>
-<span class="px-2 py-0.5 rounded bg-surface-container-high text-[10px] font-label text-primary">Illustrator</span>
-</div>
-<button class="text-xs font-label text-primary hover:text-primary-fixed flex items-center gap-1">
-<span>Explore</span>
-<span class="material-symbols-outlined text-[14px]">visibility</span>
-</button>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Interactive Skill & Toolkit Matrix -->
-<section class="flex flex-col gap-3 pt-2">
-<div class="flex items-center justify-between">
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">bolt</span>
-<h2 class="text-base font-headline font-bold uppercase tracking-wider text-on-surface">Skill Matrix</h2>
-</div>
-<span class="text-xs font-label text-on-surface-variant">Tap to expand</span>
-</div>
-<div class="grid grid-cols-2 gap-3">
-<!-- Skill 1 -->
-<div class="skill-card flex flex-col p-3.5 rounded-xl bg-surface-container cursor-pointer transition-all hover:bg-surface-container-high" data-skill="music">
-<div class="flex items-center justify-between mb-2">
-<span class="text-xs font-headline font-bold text-on-surface">Music Production</span>
-<span class="text-[10px] font-label text-primary font-bold">95%</span>
-</div>
-<div class="w-full h-1 bg-surface rounded-full overflow-hidden mb-2">
-<div class="w-[95%] h-full bg-primary rounded-full"></div>
-</div>
-<span class="text-[11px] font-body text-on-surface-variant">Synthesis, Mixing &amp; Mastering</span>
-</div>
-<!-- Skill 2 -->
-<div class="skill-card flex flex-col p-3.5 rounded-xl bg-surface-container cursor-pointer transition-all hover:bg-surface-container-high" data-skill="code">
-<div class="flex items-center justify-between mb-2">
-<span class="text-xs font-headline font-bold text-on-surface">Full-Stack Dev</span>
-<span class="text-[10px] font-label text-secondary font-bold">90%</span>
-</div>
-<div class="w-full h-1 bg-surface rounded-full overflow-hidden mb-2">
-<div class="w-[90%] h-full bg-secondary rounded-full"></div>
-</div>
-<span class="text-[11px] font-body text-on-surface-variant">JavaScript, React, Node.js</span>
-</div>
-<!-- Skill 3 -->
-<div class="skill-card flex flex-col p-3.5 rounded-xl bg-surface-container cursor-pointer transition-all hover:bg-surface-container-high" data-skill="design">
-<div class="flex items-center justify-between mb-2">
-<span class="text-xs font-headline font-bold text-on-surface">Graphic Design</span>
-<span class="text-[10px] font-label text-tertiary font-bold">88%</span>
-</div>
-<div class="w-full h-1 bg-surface rounded-full overflow-hidden mb-2">
-<div class="w-[88%] h-full bg-tertiary rounded-full"></div>
-</div>
-<span class="text-[11px] font-body text-on-surface-variant">UI/UX, Branding, Motion</span>
-</div>
-<!-- Skill 4 -->
-<div class="skill-card flex flex-col p-3.5 rounded-xl bg-surface-container cursor-pointer transition-all hover:bg-surface-container-high" data-skill="creative">
-<div class="flex items-center justify-between mb-2">
-<span class="text-xs font-headline font-bold text-on-surface">Creative Tech</span>
-<span class="text-[10px] font-label text-primary font-bold">92%</span>
-</div>
-<div class="w-full h-1 bg-surface rounded-full overflow-hidden mb-2">
-<div class="w-[92%] h-full bg-primary-fixed-dim rounded-full"></div>
-</div>
-<span class="text-[11px] font-body text-on-surface-variant">Interactive Web, Audio APIs</span>
-</div>
-</div>
-</section>
-<!-- Direct Email & Social Hub -->
-<section class="flex flex-col gap-3 pt-2">
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">share</span>
-<h2 class="text-base font-headline font-bold uppercase tracking-wider text-on-surface">Direct Link &amp; Socials</h2>
-</div>
-<div class="flex flex-col p-4 rounded-xl bg-surface-container gap-3">
-<div class="flex items-center justify-between p-3 rounded-lg bg-surface">
-<div class="flex flex-col min-w-0">
-<span class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">Direct Mail</span>
-<span class="text-xs font-body font-semibold text-secondary truncate">madhucharanvuribindi@gmail.com</span>
-</div>
-<button class="px-3 py-1.5 rounded bg-secondary text-on-secondary text-xs font-label uppercase tracking-wider font-bold hover:scale-105 transition-transform flex items-center gap-1 shadow-[0_0_10px_rgba(255,208,0,0.3)]" id="copy-email-btn">
-<span class="material-symbols-outlined text-[14px]">content_copy</span>
-<span>Copy</span>
-</button>
-</div>
-<div class="grid grid-cols-4 gap-2 pt-1">
-<a class="flex flex-col items-center justify-center p-3 rounded-lg bg-surface hover:bg-surface-container-high transition-colors text-on-surface hover:text-primary gap-1" href="#">
-<span class="material-symbols-outlined text-[20px]">code</span>
-<span class="text-[10px] font-label uppercase">GitHub</span>
-</a>
-<a class="flex flex-col items-center justify-center p-3 rounded-lg bg-surface hover:bg-surface-container-high transition-colors text-on-surface hover:text-primary gap-1" href="#">
-<span class="material-symbols-outlined text-[20px]">headphones</span>
-<span class="text-[10px] font-label uppercase">SoundCloud</span>
-</a>
-<a class="flex flex-col items-center justify-center p-3 rounded-lg bg-surface hover:bg-surface-container-high transition-colors text-on-surface hover:text-primary gap-1" href="#">
-<span class="material-symbols-outlined text-[20px]">photo_camera</span>
-<span class="text-[10px] font-label uppercase">Insta</span>
-</a>
-<a class="flex flex-col items-center justify-center p-3 rounded-lg bg-surface hover:bg-surface-container-high transition-colors text-on-surface hover:text-primary gap-1" href="#">
-<span class="material-symbols-outlined text-[20px]">work</span>
-<span class="text-[10px] font-label uppercase">LinkedIn</span>
-</a>
-</div>
-</div>
-</section>
-<!-- Interactive Contact & Collaboration Form -->
-<section class="flex flex-col gap-3 pt-2 pb-6">
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">mail</span>
-<h2 class="text-base font-headline font-bold uppercase tracking-wider text-on-surface">Initiate Transmission</h2>
-</div>
-<form class="flex flex-col p-4 rounded-xl bg-surface-container gap-3 shadow-[0_0_20px_rgba(255,122,0,0.1)]" id="contact-form">
-<div class="flex flex-col gap-1">
-<label class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">Your Name</label>
-<input class="px-3 py-2.5 rounded-lg bg-surface text-on-surface text-xs font-body focus:outline-none focus:ring-1 focus:ring-primary border-b border-outline-variant" placeholder="e.g., Alex Mercer" required="" type="text"/>
-</div>
-<div class="flex flex-col gap-1">
-<label class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">Email Address</label>
-<input class="px-3 py-2.5 rounded-lg bg-surface text-on-surface text-xs font-body focus:outline-none focus:ring-1 focus:ring-primary border-b border-outline-variant" placeholder="alex@cyberpunk.io" required="" type="email"/>
-</div>
-<div class="flex flex-col gap-1">
-<label class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">Project Type</label>
-<select class="px-3 py-2.5 rounded-lg bg-surface text-on-surface text-xs font-body focus:outline-none focus:ring-1 focus:ring-primary border-b border-outline-variant">
-<option>Music Production / Remix</option>
-<option>Full-Stack Development</option>
-<option>Graphic Design &amp; Branding</option>
-<option>General Collaboration</option>
-</select>
-</div>
-<div class="flex flex-col gap-1">
-<label class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">Message</label>
-<textarea class="px-3 py-2.5 rounded-lg bg-surface text-on-surface text-xs font-body focus:outline-none focus:ring-1 focus:ring-primary border-b border-outline-variant resize-none" placeholder="Describe your vision..." required="" rows="3"></textarea>
-</div>
-<button class="mt-2 w-full py-3 rounded-xl bg-primary text-on-primary font-headline font-bold text-xs uppercase tracking-widest shadow-[0_0_16px_rgba(255,122,0,0.4)] hover:scale-[1.02] transition-transform flex items-center justify-center gap-2" type="submit">
-<span class="material-symbols-outlined text-[16px]">send</span>
-<span>Transmit Message</span>
-</button>
-</form>
-</section>
-<!-- Toast Notification -->
-<div class="fixed bottom-24 inset-x-5 z-50 p-3 rounded-xl bg-surface-container-high border border-primary/40 text-on-surface text-xs font-body flex items-center gap-3 shadow-[0_0_20px_rgba(255,122,0,0.3)] translate-y-24 opacity-0 transition-all duration-300 pointer-events-none" id="toast">
-<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
-<span class="flex-1" id="toast-text">Message dispatched to Madhucharan!</span>
-</div>
-<script>
-    // Music Player Logic
-    const tracks = [
-      { title: "Cyberpunk Synthwave 2025", duration: "3:45", time: "1:12" },
-      { title: "Neon Nights Ambient", duration: "4:20", time: "2:05" },
-      { title: "Tokyo Bounce Beat", duration: "2:55", time: "0:45" }
-    ];
+  <main id="top">
+    <section class="wrap grid min-h-[650px] items-center gap-12 py-20 md:grid-cols-[1.3fr_.7fr] md:py-28">
+      <div>
+        <div class="mb-8 flex items-center gap-3"><span class="h-2.5 w-2.5 rounded-full bg-[#f26b21]"></span><p class="eyebrow text-[#71695f]">Portfolio / 2026</p></div>
+        <p class="eyebrow mb-5 text-[#d94332]">V. Madhucharan · Creative Technologist</p>
+        <h1 class="hero-title display max-w-[850px] font-extrabold">Ideas made<br><span class="text-[#f26b21]">to move.</span></h1>
+        <p class="mt-8 max-w-xl text-base leading-8 text-[#6f6961] md:text-lg">I work across music, visual storytelling and web development—bringing creative ideas to life through sound, design and code.</p>
+        <div class="mt-10 flex flex-wrap gap-3">
+          <a href="#work" class="rounded-full bg-[#191714] px-7 py-3.5 text-sm font-bold text-white transition hover:bg-[#d94332]">Explore my work <span aria-hidden="true">↘</span></a>
+          <a href="mailto:madhucharanvuribindi@gmail.com" class="rounded-full border border-[#cfc6b9] px-7 py-3.5 text-sm font-bold transition hover:border-[#f26b21] hover:text-[#d94332]">Get in touch</a>
+        </div>
+      </div>
+      <div class="grain relative mx-auto flex aspect-[4/5] w-full max-w-[360px] items-end overflow-hidden rounded-[2rem] border border-[#e7ded1] bg-[#eee6d9] p-7">
+        <div class="absolute -right-12 -top-10 h-64 w-64 rounded-full border-[34px] border-[#f26b21]/90"></div>
+        <div class="absolute right-12 top-28 h-36 w-36 rounded-full bg-[#f1c84b] mix-blend-multiply"></div>
+        <div class="absolute left-[-35px] top-44 h-48 w-48 rounded-full bg-[#d94332] mix-blend-multiply"></div>
+        <div class="relative z-10 w-full border-t border-[#191714]/20 pt-5">
+          <p class="eyebrow text-[#625c55]">Creative practice</p>
+          <p class="display mt-2 text-3xl font-extrabold leading-tight tracking-[-.06em]">Music.<br>Technology.<br>Visuals.</p>
+          <div class="mt-6 flex items-center justify-between text-xs font-semibold text-[#625c55]"><span>Curiosity → Creation</span><span>01 / 03</span></div>
+        </div>
+      </div>
+    </section>
 
-    let isPlaying = false;
-    let currentTrackIndex = 0;
-    const playBtn = document.getElementById('btn-play');
-    const playIcon = document.getElementById('play-icon');
-    const audioStatus = document.getElementById('audio-status');
-    const currentTrackTitle = document.getElementById('current-track-title');
-    const currentTimeEl = document.getElementById('current-time');
-    const totalTimeEl = document.getElementById('total-time');
-    const progressBar = document.getElementById('progress-bar');
-    const trackPills = document.querySelectorAll('.track-pill');
-    const equalizerBars = document.querySelectorAll('#equalizer-bars > div');
+    <section id="about" class="border-y border-[#e8e1d6] bg-[#fffdfa] py-20 md:py-24">
+      <div class="wrap grid gap-10 md:grid-cols-[.55fr_1.45fr]">
+        <div><p class="eyebrow text-[#d94332]">01 / About</p><div class="accent-rule mt-5"></div></div>
+        <div><h2 class="display max-w-3xl text-3xl font-bold leading-tight tracking-[-.055em] md:text-5xl">A creative mindset with a technical approach.</h2>
+          <p class="mt-7 max-w-2xl text-base leading-8 text-[#716b63]">My interests sit at the intersection of audio production, immersive visual storytelling and high-performance code. I enjoy exploring how these disciplines can work together to create thoughtful digital experiences.</p>
+          <div class="mt-9 flex flex-wrap gap-2"><span class="tag rounded-full px-4 py-2 text-xs font-semibold">Music &amp; Audio</span><span class="tag rounded-full px-4 py-2 text-xs font-semibold">Full-Stack Development</span><span class="tag rounded-full px-4 py-2 text-xs font-semibold">Graphic Design</span><span class="tag rounded-full px-4 py-2 text-xs font-semibold">Creative Technology</span></div>
+        </div>
+      </div>
+    </section>
 
-    function togglePlay() {
-      isPlaying = !isPlaying;
-      if (isPlaying) {
-        playIcon.textContent = 'pause';
-        audioStatus.textContent = 'PLAYING';
-        audioStatus.classList.add('text-primary');
-        audioStatus.classList.remove('text-secondary');
-        startEqualizer();
-      } else {
-        playIcon.textContent = 'play_arrow';
-        audioStatus.textContent = 'PAUSED';
-        audioStatus.classList.add('text-secondary');
-        audioStatus.classList.remove('text-primary');
-        stopEqualizer();
-      }
-    }
+    <section id="work" class="wrap py-20 md:py-28">
+      <div class="flex flex-wrap items-end justify-between gap-6"><div><p class="eyebrow text-[#d94332]">02 / Selected work</p><h2 class="display mt-4 text-4xl font-extrabold tracking-[-.06em] md:text-6xl">Things I've made<span class="text-[#f26b21]">.</span></h2></div><p class="max-w-xs text-sm leading-6 text-[#77716a]">A selection of projects across development, audio and visual design.</p></div>
+      <div class="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <article class="work-card overflow-hidden rounded-2xl">
+          <div class="relative flex h-48 items-end overflow-hidden bg-[#25231f] p-6"><div class="absolute -right-8 -top-16 h-56 w-56 rounded-full border-[28px] border-[#f26b21]"></div><div class="absolute bottom-[-42px] left-12 h-36 w-36 rotate-45 bg-[#f1c84b]"></div><span class="relative z-10 eyebrow text-white">01 / Development</span></div>
+          <div class="p-6"><h3 class="display text-xl font-bold">Neural Web OS</h3><p class="mt-3 min-h-[72px] text-sm leading-6 text-[#77716a]">A browser-based operating system concept built with modern web components and a cyberpunk visual direction.</p><div class="mt-5 flex gap-2"><span class="tag rounded-full px-3 py-1 text-[11px] font-semibold">React</span><span class="tag rounded-full px-3 py-1 text-[11px] font-semibold">Tailwind</span></div></div>
+        </article>
+        <article class="work-card overflow-hidden rounded-2xl">
+          <div class="relative flex h-48 items-end overflow-hidden bg-[#f0d9b9] p-6"><div class="absolute left-1/2 top-1/2 h-32 w-32 -translate-x-1/2 -translate-y-1/2 rounded-full border-[18px] border-[#d94332]"></div><div class="absolute left-1/2 top-1/2 h-20 w-20 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#f1c84b]"></div><span class="relative z-10 eyebrow text-[#191714]">02 / Music</span></div>
+          <div class="p-6"><h3 class="display text-xl font-bold">Tokyo Drift EP</h3><p class="mt-3 min-h-[72px] text-sm leading-6 text-[#77716a]">A four-track electronic synthwave EP inspired by the nocturnal energy of futuristic Tokyo streets.</p><div class="mt-5 flex gap-2"><span class="tag rounded-full px-3 py-1 text-[11px] font-semibold">Ableton</span><span class="tag rounded-full px-3 py-1 text-[11px] font-semibold">SoundCloud</span></div></div>
+        </article>
+        <article class="work-card overflow-hidden rounded-2xl">
+          <div class="relative flex h-48 items-end overflow-hidden bg-[#e8b6a3] p-6"><div class="absolute -right-3 top-[-55px] h-48 w-48 rotate-12 border-[24px] border-[#f26b21]"></div><div class="absolute bottom-[-38px] left-12 h-32 w-32 rounded-full bg-[#f1c84b]"></div><span class="relative z-10 eyebrow text-[#191714]">03 / Visual design</span></div>
+          <div class="p-6"><h3 class="display text-xl font-bold">Neon Tokyo Brand Identity</h3><p class="mt-3 min-h-[72px] text-sm leading-6 text-[#77716a]">A visual identity concept featuring custom typography layouts and motion graphics for a cyberpunk event.</p><div class="mt-5 flex gap-2"><span class="tag rounded-full px-3 py-1 text-[11px] font-semibold">Figma</span><span class="tag rounded-full px-3 py-1 text-[11px] font-semibold">Illustrator</span></div></div>
+        </article>
+      </div>
+    </section>
 
-    function setTrack(index) {
-      currentTrackIndex = index;
-      const track = tracks[index];
-      currentTrackTitle.textContent = track.title;
-      totalTimeEl.textContent = track.duration;
-      currentTimeEl.textContent = track.time;
-      
-      trackPills.forEach((pill, i) => {
-        if (i === index) {
-          pill.className = 'track-pill px-2 py-1 rounded bg-primary text-on-primary text-[10px] font-label uppercase tracking-wider shrink-0';
-        } else {
-          pill.className = 'track-pill px-2 py-1 rounded bg-surface-container-high text-on-surface-variant text-[10px] font-label uppercase tracking-wider shrink-0';
-        }
-      });
-    }
+    <section id="skills" class="bg-[#211f1b] py-20 text-[#f6f3ed] md:py-24">
+      <div class="wrap grid gap-12 md:grid-cols-[.7fr_1.3fr]">
+        <div><p class="eyebrow text-[#f1c84b]">03 / Capabilities</p><h2 class="display mt-5 text-4xl font-extrabold tracking-[-.06em] md:text-5xl">Skills &amp;<br>toolkit<span class="text-[#f26b21]">.</span></h2><p class="mt-6 max-w-sm text-sm leading-7 text-[#b9b2a8]">A mix of technical and creative skills used across projects.</p></div>
+        <div class="space-y-8">
+          <div><div class="mb-3 flex justify-between"><h3 class="font-semibold">Music Production</h3><span class="text-sm text-[#f1c84b]">95%</span></div><div class="skill-line"><span style="width:95%"></span></div><p class="mt-2 text-xs text-[#aaa39a]">Synthesis, mixing &amp; mastering</p></div>
+          <div><div class="mb-3 flex justify-between"><h3 class="font-semibold">Full-Stack Development</h3><span class="text-sm text-[#f1c84b]">90%</span></div><div class="skill-line"><span style="width:90%"></span></div><p class="mt-2 text-xs text-[#aaa39a]">JavaScript, React, Node.js</p></div>
+          <div><div class="mb-3 flex justify-between"><h3 class="font-semibold">Graphic Design</h3><span class="text-sm text-[#f1c84b]">88%</span></div><div class="skill-line"><span style="width:88%"></span></div><p class="mt-2 text-xs text-[#aaa39a]">UI/UX, branding, motion</p></div>
+          <div><div class="mb-3 flex justify-between"><h3 class="font-semibold">Creative Technology</h3><span class="text-sm text-[#f1c84b]">92%</span></div><div class="skill-line"><span style="width:92%"></span></div><p class="mt-2 text-xs text-[#aaa39a]">Interactive web, audio APIs</p></div>
+        </div>
+      </div>
+    </section>
 
-    playBtn.addEventListener('click', togglePlay);
-
-    document.getElementById('btn-next').addEventListener('click', () => {
-      currentTrackIndex = (currentTrackIndex + 1) % tracks.length;
-      setTrack(currentTrackIndex);
-    });
-
-    document.getElementById('btn-prev').addEventListener('click', () => {
-      currentTrackIndex = (currentTrackIndex - 1 + tracks.length) % tracks.length;
-      setTrack(currentTrackIndex);
-    });
-
-    trackPills.forEach((pill, idx) => {
-      pill.addEventListener('click', () => setTrack(idx));
-    });
-
-    let eqInterval;
-    function startEqualizer() {
-      eqInterval = setInterval(() => {
-        equalizerBars.forEach(bar => {
-          const randomHeight = Math.floor(Math.random() * 40) + 8;
-          bar.style.height = `${randomHeight}px`;
-        });
-      }, 120);
-    }
-
-    function stopEqualizer() {
-      clearInterval(eqInterval);
-      equalizerBars.forEach(bar => {
-        bar.style.height = '12px';
-      });
-    }
-
-    // Filter Tabs Logic
-    const filterTabs = document.querySelectorAll('.filter-tab');
-    const projectCards = document.querySelectorAll('.project-card');
-
-    filterTabs.forEach(tab => {
-      tab.addEventListener('click', () => {
-        filterTabs.forEach(t => {
-          t.className = 'filter-tab px-3 py-1.5 rounded-lg bg-surface-container text-on-surface-variant text-xs font-label uppercase tracking-wider font-semibold hover:text-on-surface';
-        });
-        tab.className = 'filter-tab px-3 py-1.5 rounded-lg bg-primary text-on-primary text-xs font-label uppercase tracking-wider font-semibold shadow-[0_0_10px_rgba(255,122,0,0.3)]';
-        
-        const filter = tab.getAttribute('data-filter');
-        projectCards.forEach(card => {
-          if (filter === 'all' || card.getAttribute('data-category') === filter) {
-            card.style.display = 'flex';
-          } else {
-            card.style.display = 'none';
-          }
-        });
-      });
-    });
-
-    // Copy Email Logic
-    const copyBtn = document.getElementById('copy-email-btn');
-    copyBtn.addEventListener('click', () => {
-      navigator.clipboard.writeText('madhucharanvuribindi@gmail.com');
-      showToast('Email copied to clipboard!');
-    });
-
-    // Contact Form Submission
-    const contactForm = document.getElementById('contact-form');
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      showToast('Message dispatched to Madhucharan!');
-      contactForm.reset();
-    });
-
-    // Toast Helper
-    function showToast(message) {
-      const toast = document.getElementById('toast');
-      const toastText = document.getElementById('toast-text');
-      toastText.textContent = message;
-      toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
-      setTimeout(() => {
-        toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
-      }, 3000);
-    }
-  </script>
-</div></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl" data-active-classes="text-primary bg-surface-container-high/50"><div class="flex justify-around items-center h-20 px-3"><a aria-current="page" class="flex flex-col items-center justify-center gap-1 w-16 h-16 transition-all rounded-xl text-primary bg-surface-container-high/50" data-path="home" href="#"><span class="material-symbols-outlined">home</span><span class="text-[10px] font-label uppercase tracking-widest">Home</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all rounded-xl" data-path="music" href="#"><span class="material-symbols-outlined">music_note</span><span class="text-[10px] font-label uppercase tracking-widest">Music</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all rounded-xl" data-path="projects" href="#"><span class="material-symbols-outlined">code</span><span class="text-[10px] font-label uppercase tracking-widest">Projects</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all rounded-xl" data-path="contact" href="#"><span class="material-symbols-outlined">mail</span><span class="text-[10px] font-label uppercase tracking-widest">Contact</span></a></div></nav></body></html>
+    <section id="contact" class="wrap py-20 md:py-28">
+      <div class="rounded-[2rem] bg-[#f0e7d9] p-8 md:p-14">
+        <p class="eyebrow text-[#d94332]">04 / Contact</p>
+        <div class="mt-5 grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
+          <div><h2 class="display max-w-2xl text-4xl font-extrabold leading-tight tracking-[-.06em] md:text-6xl">Have an idea?<br>Let's make it real.</h2><p class="mt-5 text-sm leading-7 text-[#716b63]">For project enquiries, collaborations or just to connect, send me an email.</p></div>
+          <a href="mailto:madhucharanvuribindi@gmail.com" class="inline-flex items-center justify-center gap-3 rounded-full bg-[#d94332] px-7 py-4 text-sm font-bold text-white transition hover:bg-[#191714]">madhucharanvuribindi@gmail.com <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="border-t border-[#e8e1d6] py-7"><div class="wrap flex flex-wrap items-center justify-between gap-3 text-xs text-[#77716a]"><span class="font-bold text-[#191714]">V. MADHUCHARAN</span><span>Creative Technologist · Music · Code · Visuals</span><a href="#top" class="font-semibold hover:text-[#d94332]">Back to top ↑</a></div></footer>
+</body>
+</html>
