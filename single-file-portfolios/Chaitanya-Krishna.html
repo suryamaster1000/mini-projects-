@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Chaitanya Krishna — Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f8f8f5;
+    color: #171717;
+    padding: 30px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-family: 'Space Grotesk';
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+.hero {
+    padding: 120px 0 100px;
+}
+
+.tag {
+    color: #5265e8;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+h1 {
+    font-family: 'Space Grotesk';
+    font-size: 65px;
+    line-height: 1.1;
+    margin: 25px 0;
+}
+
+h1 span {
+    color: #5265e8;
+}
+
+.hero p {
+    color: #666;
+    font-size: 17px;
+    max-width: 480px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 25px;
+    background: #171717;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #5265e8;
+}
+
+section {
+    padding: 55px 0;
+    border-top: 1px solid #ddd;
+}
+
+h2 {
+    font-family: 'Space Grotesk';
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.about {
+    max-width: 650px;
+    color: #666;
+    line-height: 1.8;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    padding: 12px 20px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    font-size: 14px;
+}
+
+.project {
+    padding: 22px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.project h3 {
+    font-family: 'Space Grotesk';
+    margin-bottom: 8px;
+}
+
+.project p {
+    color: #777;
+}
+
+.contact a {
+    color: #5265e8;
+    text-decoration: none;
+}
+
+footer {
+    border-top: 1px solid #ddd;
+    padding: 25px 0;
+    color: #888;
+    font-size: 13px;
+}
+
+@media(max-width:600px) {
+    body {
+        padding: 20px 6%;
+    }
+
+    h1 {
+        font-size: 43px;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 85px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">CK.</div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <div class="tag">HELLO, WORLD! I'M CHAITANYA KRISHNA</div>
+
+    <h1>Building ideas<br>
+    into <span>reality.</span></h1>
+
+    <p>
+    I'm a Computer Science student passionate about
+    technology, programming and creating meaningful
+    digital experiences.
+    </p>
+
+    <a href="#projects" class="btn">Explore My Work ↗</a>
+</div>
+
+<section id="about">
+    <h2>01 / About Me</h2>
+    <p class="about">
+    I am a first-year B.Tech CSE (AI & ML) student.
+    I enjoy exploring new technologies, learning
+    programming and improving my creative thinking.
+    My goal is to become a skilled developer.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>02 / Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Problem Solving</span>
+        <span>AI & ML</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>03 / Selected Projects</h2>
+
+    <div class="project">
+        <h3>01. Student Portfolio</h3>
+        <p>A personal website built using HTML and CSS.</p>
+    </div>
+
+    <div class="project">
+        <h3>02. Python Programs</h3>
+        <p>Simple programming projects and logical solutions.</p>
+    </div>
+
+    <div class="project">
+        <h3>03. Web Design</h3>
+        <p>Creative web pages using HTML and CSS.</p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>04 / Let's Connect</h2>
+    <p>Have an idea or want to connect?</p>
+    <p>Email: <a href="mailto:yourmail@gmail.com">
+    yourmail@gmail.com</a></p>
+</section>
+
+<footer>
+    © 2026 Chaitanya Krishna — Designed with simplicity.
+</footer>
+
+</body>
+</html>
