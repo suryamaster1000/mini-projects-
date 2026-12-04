@@ -10,9 +10,9 @@ A collection of student portfolios built as part of our group project. Each stud
 | 2 | Nali Venkata Sai | [View Portfolio](https://suryamaster1000.github.io/mini-projects-/nali-venkata-sai-portfolio/) |
 | 3 | V. Madhucharan | [View Portfolio](https://suryamaster1000.github.io/mini-projects-/v-madhucharan-portfolio/) |
 | 4 | Surya Neerukonda | [View Portfolio](https://suryamaster1000.github.io/mini-projects-/surya-neerukonda-portfolio/) |
-| 5 | Student 05 | [View Portfolio](https://suryamaster1000.github.io/mini-projects-/student-portfolio-05/) |
+| 5 | Shiba Lokesh | [View Portfolio](https://suryamaster1000.github.io/mini-projects-/student-portfolio-05/) |
 | 6 | Shaik Kareem Ahmad Ghori | [View Portfolio](https://suryamaster1000.github.io/mini-projects-/shaik-kareem-ahmad-ghori-portfolio/) |
-| 7 | Student 07 | [View Portfolio](https://suryamaster1000.github.io/mini-projects-/student-portfolio-07/) |
+| 7 | Madhu Charan | [View Portfolio](https://suryamaster1000.github.io/mini-projects-/student-portfolio-07/) |
 | 8 | Krishna | [View Portfolio](https://suryamaster1000.github.io/mini-projects-/krishna-portfolio/) |
 | 9 | Kundurthi Pranav | [View Portfolio](https://suryamaster1000.github.io/mini-projects-/student-portfolio-09/) |
 | 10 | Konda Swaminadh | [View Portfolio](https://suryamaster1000.github.io/mini-projects-/student-portfolio-10/) |
