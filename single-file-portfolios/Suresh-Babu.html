@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f3ed">
+  <meta name="description" content="Portfolio of Suresh Babu — creative technologist working across music, code and visual design.">
+  <title>Suresh Babu — Creative Technologist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--paper:#f6f3ed;--ink:#191714;--muted:#77716a;--orange:#f26b21;--red:#d94332;--yellow:#f1c84b}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}
+    h1,h2,h3,.display{font-family:'Manrope',sans-serif}
+    .wrap{width:min(1120px,calc(100% - 44px));margin-inline:auto}
+    .eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+    .accent-rule{height:4px;width:54px;background:linear-gradient(90deg,var(--orange) 0 55%,var(--red) 55% 78%,var(--yellow) 78%)}
+    .work-card{background:#fffdfa;border:1px solid #e8e1d6;transition:transform .25s ease,box-shadow .25s ease}
+    .work-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px #30251612}
+    .tag{background:#f4eee5;border:1px solid #e8dfd2}
+    .skill-line{height:5px;background:#e9e3d9;border-radius:20px;overflow:hidden}
+    .skill-line span{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,var(--orange),var(--red))}
+    .grain{background-image:radial-gradient(#21190d0c .7px,transparent .7px);background-size:8px 8px}
+    a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+    @media(min-width:768px){.hero-title{font-size:clamp(58px,7.5vw,100px);line-height:.98;letter-spacing:-.075em}}
+    @media(max-width:767px){.hero-title{font-size:clamp(48px,14vw,76px);line-height:.98;letter-spacing:-.07em}}
+  </style>
+</head>
+<body>
+  <header class="sticky top-0 z-30 border-b border-[#e8e1d6] bg-[#f6f3ed]/90 backdrop-blur-md">
+    <div class="wrap flex h-[72px] items-center justify-between">
+      <a href="#top" class="display text-lg font-extrabold tracking-[-.06em]">V.M<span class="text-[#f26b21]">.</span></a>
+      <nav class="hidden items-center gap-9 text-sm font-semibold text-[#625c55] md:flex" aria-label="Main navigation">
+        <a class="hover:text-[#d94332]" href="#about">About</a><a class="hover:text-[#d94332]" href="#work">Selected work</a><a class="hover:text-[#d94332]" href="#skills">Skills</a><a class="hover:text-[#d94332]" href="#contact">Contact</a>
+      </nav>
+      <a href="mailto:madhucharanvuribindi@gmail.com" class="rounded-full bg-[#191714] px-5 py-2.5 text-xs font-bold text-white transition hover:bg-[#d94332]">Let's talk <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="wrap grid min-h-[650px] items-center gap-12 py-20 md:grid-cols-[1.3fr_.7fr] md:py-28">
+      <div>
+        <div class="mb-8 flex items-center gap-3"><span class="h-2.5 w-2.5 rounded-full bg-[#f26b21]"></span><p class="eyebrow text-[#71695f]">Portfolio / 2026</p></div>
+        <p class="eyebrow mb-5 text-[#d94332]">Suresh Babu · Creative Technologist</p>
+        <h1 class="hero-title display max-w-[850px] font-extrabold">Ideas made<br><span class="text-[#f26b21]">to move.</span></h1>
+        <p class="mt-8 max-w-xl text-base leading-8 text-[#6f6961] md:text-lg">I work across music, visual storytelling and web development—bringing creative ideas to life through sound, design and code.</p>
+        <div class="mt-10 flex flex-wrap gap-3">
+          <a href="#work" class="rounded-full bg-[#191714] px-7 py-3.5 text-sm font-bold text-white transition hover:bg-[#d94332]">Explore my work <span aria-hidden="true">↘</span></a>
+          <a href="mailto:madhucharanvuribindi@gmail.com" class="rounded-full border border-[#cfc6b9] px-7 py-3.5 text-sm font-bold transition hover:border-[#f26b21] hover:text-[#d94332]">Get in touch</a>
+        </div>
+      </div>
+      <div class="grain relative mx-auto flex aspect-[4/5] w-full max-w-[360px] items-end overflow-hidden rounded-[2rem] border border-[#e7ded1] bg-[#eee6d9] p-7">
+        <div class="absolute -right-12 -top-10 h-64 w-64 rounded-full border-[34px] border-[#f26b21]/90"></div>
+        <div class="absolute right-12 top-28 h-36 w-36 rounded-full bg-[#f1c84b] mix-blend-multiply"></div>
+        <div class="absolute left-[-35px] top-44 h-48 w-48 rounded-full bg-[#d94332] mix-blend-multiply"></div>
+        <div class="relative z-10 w-full border-t border-[#191714]/20 pt-5">
+          <p class="eyebrow text-[#625c55]">Creative practice</p>
+          <p class="display mt-2 text-3xl font-extrabold leading-tight tracking-[-.06em]">Music.<br>Technology.<br>Visuals.</p>
+          <div class="mt-6 flex items-center justify-between text-xs font-semibold text-[#625c55]"><span>Curiosity → Creation</span><span>01 / 03</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="border-y border-[#e8e1d6] bg-[#fffdfa] py-20 md:py-24">
+      <div class="wrap grid gap-10 md:grid-cols-[.55fr_1.45fr]">
+        <div><p class="eyebrow text-[#d94332]">01 / About</p><div class="accent-rule mt-5"></div></div>
+        <div><h2 class="display max-w-3xl text-3xl font-bold leading-tight tracking-[-.055em] md:text-5xl">A creative mindset with a technical approach.</h2>
+          <p class="mt-7 max-w-2xl text-base leading-8 text-[#716b63]">My interests sit at the intersection of audio production, immersive visual storytelling and high-performance code. I enjoy exploring how these disciplines can work together to create thoughtful digital experiences.</p>
+          <div class="mt-9 flex flex-wrap gap-2"><span class="tag rounded-full px-4 py-2 text-xs font-semibold">Music &amp; Audio</span><span class="tag rounded-full px-4 py-2 text-xs font-semibold">Full-Stack Development</span><span class="tag rounded-full px-4 py-2 text-xs font-semibold">Graphic Design</span><span class="tag rounded-full px-4 py-2 text-xs font-semibold">Creative Technology</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="wrap py-20 md:py-28">
+      <div class="flex flex-wrap items-end justify-between gap-6"><div><p class="eyebrow text-[#d94332]">02 / Selected work</p><h2 class="display mt-4 text-4xl font-extrabold tracking-[-.06em] md:text-6xl">Things I've made<span class="text-[#f26b21]">.</span></h2></div><p class="max-w-xs text-sm leading-6 text-[#77716a]">A selection of projects across development, audio and visual design.</p></div>
+      <div class="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <article class="work-card overflow-hidden rounded-2xl">
+          <div class="relative flex h-48 items-end overflow-hidden bg-[#25231f] p-6"><div class="absolute -right-8 -top-16 h-56 w-56 rounded-full border-[28px] border-[#f26b21]"></div><div class="absolute bottom-[-42px] left-12 h-36 w-36 rotate-45 bg-[#f1c84b]"></div><span class="relative z-10 eyebrow text-white">01 / Development</span></div>
+          <div class="p-6"><h3 class="display text-xl font-bold">Neural Web OS</h3><p class="mt-3 min-h-[72px] text-sm leading-6 text-[#77716a]">A browser-based operating system concept built with modern web components and a cyberpunk visual direction.</p><div class="mt-5 flex gap-2"><span class="tag rounded-full px-3 py-1 text-[11px] font-semibold">React</span><span class="tag rounded-full px-3 py-1 text-[11px] font-semibold">Tailwind</span></div></div>
+        </article>
+        <article class="work-card overflow-hidden rounded-2xl">
+          <div class="relative flex h-48 items-end overflow-hidden bg-[#f0d9b9] p-6"><div class="absolute left-1/2 top-1/2 h-32 w-32 -translate-x-1/2 -translate-y-1/2 rounded-full border-[18px] border-[#d94332]"></div><div class="absolute left-1/2 top-1/2 h-20 w-20 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#f1c84b]"></div><span class="relative z-10 eyebrow text-[#191714]">02 / Music</span></div>
+          <div class="p-6"><h3 class="display text-xl font-bold">Tokyo Drift EP</h3><p class="mt-3 min-h-[72px] text-sm leading-6 text-[#77716a]">A four-track electronic synthwave EP inspired by the nocturnal energy of futuristic Tokyo streets.</p><div class="mt-5 flex gap-2"><span class="tag rounded-full px-3 py-1 text-[11px] font-semibold">Ableton</span><span class="tag rounded-full px-3 py-1 text-[11px] font-semibold">SoundCloud</span></div></div>
+        </article>
+        <article class="work-card overflow-hidden rounded-2xl">
+          <div class="relative flex h-48 items-end overflow-hidden bg-[#e8b6a3] p-6"><div class="absolute -right-3 top-[-55px] h-48 w-48 rotate-12 border-[24px] border-[#f26b21]"></div><div class="absolute bottom-[-38px] left-12 h-32 w-32 rounded-full bg-[#f1c84b]"></div><span class="relative z-10 eyebrow text-[#191714]">03 / Visual design</span></div>
+          <div class="p-6"><h3 class="display text-xl font-bold">Neon Tokyo Brand Identity</h3><p class="mt-3 min-h-[72px] text-sm leading-6 text-[#77716a]">A visual identity concept featuring custom typography layouts and motion graphics for a cyberpunk event.</p><div class="mt-5 flex gap-2"><span class="tag rounded-full px-3 py-1 text-[11px] font-semibold">Figma</span><span class="tag rounded-full px-3 py-1 text-[11px] font-semibold">Illustrator</span></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="bg-[#211f1b] py-20 text-[#f6f3ed] md:py-24">
+      <div class="wrap grid gap-12 md:grid-cols-[.7fr_1.3fr]">
+        <div><p class="eyebrow text-[#f1c84b]">03 / Capabilities</p><h2 class="display mt-5 text-4xl font-extrabold tracking-[-.06em] md:text-5xl">Skills &amp;<br>toolkit<span class="text-[#f26b21]">.</span></h2><p class="mt-6 max-w-sm text-sm leading-7 text-[#b9b2a8]">A mix of technical and creative skills used across projects.</p></div>
+        <div class="space-y-8">
+          <div><div class="mb-3 flex justify-between"><h3 class="font-semibold">Music Production</h3><span class="text-sm text-[#f1c84b]">95%</span></div><div class="skill-line"><span style="width:95%"></span></div><p class="mt-2 text-xs text-[#aaa39a]">Synthesis, mixing &amp; mastering</p></div>
+          <div><div class="mb-3 flex justify-between"><h3 class="font-semibold">Full-Stack Development</h3><span class="text-sm text-[#f1c84b]">90%</span></div><div class="skill-line"><span style="width:90%"></span></div><p class="mt-2 text-xs text-[#aaa39a]">JavaScript, React, Node.js</p></div>
+          <div><div class="mb-3 flex justify-between"><h3 class="font-semibold">Graphic Design</h3><span class="text-sm text-[#f1c84b]">88%</span></div><div class="skill-line"><span style="width:88%"></span></div><p class="mt-2 text-xs text-[#aaa39a]">UI/UX, branding, motion</p></div>
+          <div><div class="mb-3 flex justify-between"><h3 class="font-semibold">Creative Technology</h3><span class="text-sm text-[#f1c84b]">92%</span></div><div class="skill-line"><span style="width:92%"></span></div><p class="mt-2 text-xs text-[#aaa39a]">Interactive web, audio APIs</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap py-20 md:py-28">
+      <div class="rounded-[2rem] bg-[#f0e7d9] p-8 md:p-14">
+        <p class="eyebrow text-[#d94332]">04 / Contact</p>
+        <div class="mt-5 grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
+          <div><h2 class="display max-w-2xl text-4xl font-extrabold leading-tight tracking-[-.06em] md:text-6xl">Have an idea?<br>Let's make it real.</h2><p class="mt-5 text-sm leading-7 text-[#716b63]">For project enquiries, collaborations or just to connect, send me an email.</p></div>
+          <a href="mailto:madhucharanvuribindi@gmail.com" class="inline-flex items-center justify-center gap-3 rounded-full bg-[#d94332] px-7 py-4 text-sm font-bold text-white transition hover:bg-[#191714]">madhucharanvuribindi@gmail.com <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="border-t border-[#e8e1d6] py-7"><div class="wrap flex flex-wrap items-center justify-between gap-3 text-xs text-[#77716a]"><span class="font-bold text-[#191714]">SURESH BABU</span><span>Creative Technologist · Music · Code · Visuals</span><a href="#top" class="font-semibold hover:text-[#d94332]">Back to top ↑</a></div></footer>
+</body>
+</html>
