@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#160d18">
+  <meta name="description" content="Karimula's personal portfolio — first-year B.Tech CSE student specializing in AI and Machine Learning.">
+  <title>Karimula | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#160d18;--panel:#241629;--panel2:#321d31;--text:#f5f8ff;--muted:#aebdd3;--cyan:#ffb86b;--blue:#ff6f91;--line:rgba(153,190,235,.16);--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:radial-gradient(ellipse at 12% 8%,rgba(190,75,112,.18),transparent 34%),radial-gradient(ellipse at 90% 42%,rgba(255,184,107,.10),transparent 30%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.7}
+    a{color:inherit}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .header{position:sticky;top:0;z-index:20;background:rgba(8,14,28,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{font:700 1.45rem "Space Grotesk";text-decoration:none;letter-spacing:-.06em}.logo span{color:var(--cyan)}
+    .links{display:flex;align-items:center;gap:28px;list-style:none;margin:0;padding:0}.links a{color:var(--muted);font-size:.92rem;text-decoration:none;transition:color .2s}.links a:hover{color:var(--cyan)}
+    .menu{display:none;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:white;font-size:1.25rem;padding:7px 12px;cursor:pointer}
+    .hero{min-height:680px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:55px;padding-block:95px 80px}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--cyan);font-size:.77rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase}
+    .pulse{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 16px var(--cyan)}
+    h1,h2,h3{font-family:"Space Grotesk";line-height:1.15;letter-spacing:-.045em}
+    h1{font-size:clamp(3.2rem,7vw,5.7rem);margin:22px 0 12px}h1 span,.section-title span{color:var(--cyan)}
+    .role{font:600 clamp(1.2rem,3vw,1.7rem) "Space Grotesk";margin:0 0 20px}.role span{color:var(--cyan)}
+    .intro{max-width:600px;color:var(--muted);font-size:1.06rem}
+    .actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid var(--line);font-weight:700;text-decoration:none;transition:transform .2s,border-color .2s,box-shadow .2s}
+    .btn.primary{color:#21131b;border:0;background:linear-gradient(110deg,var(--blue),var(--cyan))}.btn.secondary{background:rgba(255,255,255,.035)}
+    .btn:hover{transform:translateY(-3px);border-color:var(--cyan);box-shadow:0 8px 28px rgba(255,184,107,.13)}
+    .profile-card{position:relative;overflow:hidden;padding:30px;border:1px solid rgba(255,184,107,.25);border-radius:28px;background:linear-gradient(145deg,rgba(22,42,70,.94),rgba(12,23,42,.9));box-shadow:0 30px 90px rgba(0,0,0,.28)}
+    .profile-card:after{content:"";position:absolute;width:220px;height:220px;right:-100px;top:-115px;border-radius:50%;background:rgba(255,111,145,.15);filter:blur(5px)}
+    .avatar{width:132px;height:132px;display:grid;place-items:center;border-radius:36px;margin-bottom:25px;background:linear-gradient(135deg,var(--cyan),var(--blue));color:#21131b;font:700 4.3rem "Space Grotesk";box-shadow:0 15px 45px rgba(0,195,255,.2)}
+    .profile-card h2{margin:0 0 7px;font-size:1.65rem}.profile-card p{margin:0;color:var(--muted)}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tag{font-size:.78rem;color:#f4d8d0;padding:7px 11px;border:1px solid var(--line);border-radius:999px;background:#ffffff08}
+    .section{padding:46px 0 65px}.section-head{margin-bottom:25px}.section-head h2{font-size:clamp(2rem,4vw,2.8rem);margin:8px 0}.section-head p{margin:0;color:var(--muted)}
+    .panel,.skill,.project{border:1px solid var(--line);border-radius:20px;background:rgba(17,29,50,.82);box-shadow:0 16px 48px rgba(0,0,0,.12)}
+    .panel{padding:clamp(24px,4vw,38px)}.panel h3{font-size:1.3rem;color:var(--cyan);margin:0 0 12px}.panel p{color:var(--muted);margin:0}
+    .details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:25px}
+    .detail{padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#ffffff05}.detail strong{display:block;color:var(--cyan);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase}.detail span{color:var(--text);font-size:.94rem}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .skill,.project{padding:24px;transition:transform .2s,border-color .2s}.skill:hover,.project:hover{transform:translateY(-5px);border-color:rgba(255,184,107,.55)}
+    .number{display:block;color:var(--cyan);font:600 .76rem "Space Grotesk";letter-spacing:.13em;margin-bottom:19px}
+    .skill h3,.project h3{margin:0 0 9px;font-size:1.12rem}.skill p,.project p{margin:0;color:var(--muted);font-size:.94rem}
+    .tech{display:inline-block;margin-top:18px;color:var(--cyan);font-size:.8rem}
+    .contact{display:flex;align-items:center;justify-content:space-between;gap:25px}.contact p{margin:9px 0 0;color:var(--muted)}
+    footer{margin-top:55px;padding:25px 0;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:.88rem}
+    :focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
+    @media(max-width:850px){.hero{min-height:auto;grid-template-columns:1fr;gap:35px;padding-block:75px 55px}.profile-card{max-width:520px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.wrap{width:calc(100% - 32px)}.nav{height:auto;min-height:70px;flex-wrap:wrap;padding-block:13px}.menu{display:block}.links{display:none;flex-basis:100%;flex-direction:column;align-items:flex-start;gap:0;padding:5px 0 12px}.links.open{display:flex}.links li{width:100%}.links a{display:block;padding:9px 2px}.hero{padding-top:58px}h1{font-size:clamp(3rem,15vw,4.4rem)}.grid,.details{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}.section{padding-block:35px 48px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <header class="header"><nav class="nav wrap" aria-label="Main navigation">
+    <a class="logo" href="#home">Karimula<span>.</span></a>
+    <button class="menu" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <ul class="links" id="navLinks">
+      <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav></header>
+  <main>
+    <section class="hero wrap" id="home">
+      <div>
+        <span class="eyebrow"><span class="pulse"></span> Welcome to my portfolio</span>
+        <h1>Hi, I'm <span>Karimula.</span></h1>
+        <p class="role">I'm a <span id="typing">CSE AIML Student</span></p>
+        <p class="intro">A passionate first-year B.Tech CSE (AI &amp; ML) student. I love learning new technologies, exploring artificial intelligence, and building creative projects.</p>
+        <div class="actions"><a class="btn primary" href="#projects">Explore my projects ↗</a><a class="btn secondary" href="#contact">Contact me</a></div>
+      </div>
+      <aside class="profile-card" aria-label="Karimula profile summary">
+        <div class="avatar" aria-hidden="true">K</div>
+        <h2>Karimula</h2><p>B.Tech · Computer Science &amp; Engineering</p>
+        <div class="tags"><span class="tag">AI &amp; ML</span><span class="tag">Developer in progress</span><span class="tag">First Year</span></div>
+      </aside>
+    </section>
+
+    <section class="section wrap" id="about">
+      <div class="section-head"><span class="eyebrow">01 / Get to know me</span><h2 class="section-title">About <span>me</span></h2></div>
+      <div class="panel"><h3>Who am I?</h3><p>Hello! I'm Karimula, a first-year B.Tech student specializing in Computer Science and Engineering with Artificial Intelligence and Machine Learning. I am interested in programming, web development, AI and modern technologies.</p>
+        <div class="details">
+          <div class="detail"><strong>Education</strong><span>B.Tech</span></div><div class="detail"><strong>Branch</strong><span>CSE (AI &amp; ML)</span></div>
+          <div class="detail"><strong>Year</strong><span>First Year</span></div><div class="detail"><strong>College</strong><span>DR RVR &amp; NRI University</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="skills">
+      <div class="section-head"><span class="eyebrow">02 / My toolkit</span><h2 class="section-title">Skills &amp; <span>interests</span></h2><p>Technologies and topics I am learning and exploring.</p></div>
+      <div class="grid">
+        <article class="skill"><span class="number">SKILL 01</span><h3>Python</h3><p>Learning programming and problem solving.</p></article>
+        <article class="skill"><span class="number">SKILL 02</span><h3>C Programming</h3><p>Learning basic programming concepts.</p></article>
+        <article class="skill"><span class="number">SKILL 03</span><h3>HTML</h3><p>Creating website structures.</p></article>
+        <article class="skill"><span class="number">SKILL 04</span><h3>CSS</h3><p>Designing attractive web pages.</p></article>
+        <article class="skill"><span class="number">SKILL 05</span><h3>Artificial Intelligence</h3><p>Exploring AI and machine learning.</p></article>
+        <article class="skill"><span class="number">SKILL 06</span><h3>JavaScript</h3><p>Learning interactive web development.</p></article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="projects">
+      <div class="section-head"><span class="eyebrow">03 / What I'm building</span><h2 class="section-title">My <span>projects</span></h2><p>A few projects from my current learning journey.</p></div>
+      <div class="grid">
+        <article class="project"><span class="number">PROJECT 01</span><h3>Personal Portfolio</h3><p>A personal website built using HTML, CSS and JavaScript.</p><span class="tech">HTML · CSS · JavaScript</span></article>
+        <article class="project"><span class="number">PROJECT 02</span><h3>Python Programs</h3><p>Simple Python programs to improve programming skills.</p><span class="tech">Python</span></article>
+        <article class="project"><span class="number">PROJECT 03</span><h3>AI Learning Project</h3><p>Exploring artificial intelligence and its applications.</p><span class="tech">AI · Machine Learning</span></article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="contact">
+      <div class="panel contact"><div><span class="eyebrow">04 / Let's connect</span><h2 class="section-title" style="margin:10px 0">Have an idea?</h2><p>Have a project or want to connect? Karimula would be happy to hear from you.</p><p style="margin-top:12px">Email address has not been provided yet.</p></div><a class="btn primary" href="mailto:?subject=Hello%20Karimula">Send an email ↗</a></div>
+    </section>
+  </main>
+  <footer><div class="wrap">© <span id="year"></span> Karimula · Designed with curiosity and code.</div></footer>
+  <script>
+    const menuBtn=document.getElementById('menuBtn');
+    const navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');menuBtn.textContent=open?'×':'☰';});
+    navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.setAttribute('aria-label','Open navigation menu');menuBtn.textContent='☰';}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const typing=document.getElementById('typing');
+    const roles=['CSE AIML Student','Aspiring Developer','Technology Enthusiast'];
+    let roleIndex=0,charIndex=roles[0].length,deleting=true;
+    function typeRole(){const word=roles[roleIndex];typing.textContent=word.slice(0,charIndex);if(deleting){charIndex--;if(charIndex<0){deleting=false;roleIndex=(roleIndex+1)%roles.length;charIndex=0;}}else{charIndex++;if(charIndex>roles[roleIndex].length){deleting=true;setTimeout(typeRole,1150);return;}}setTimeout(typeRole,deleting?48:85);}
+    if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){setTimeout(typeRole,1300);}
+  </script>
+</body>
+</html>
