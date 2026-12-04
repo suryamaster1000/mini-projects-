@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d1b">
+<meta name="description" content="A student portfolio showcasing education, skills and beginner projects.">
+<title>Student Portfolio | Future AI Engineer</title>
+<style>
+:root{color-scheme:dark;--bg:#080d1b;--panel:#111a2d;--muted:#a6b4ca;--cyan:#5ee7f5;--blue:#6c8cff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#16294b 0,transparent 38%),var(--bg);color:#f4f7ff;font-family:Inter,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#080d1bdc;backdrop-filter:blur(14px);border-bottom:1px solid #26334c}
+nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.08em}.brand span{color:var(--cyan)}
+.links{display:flex;gap:22px;flex-wrap:wrap}.links a{font-size:.9rem;color:#c3cee0}.links a:hover{color:var(--cyan)}
+.hero{min-height:620px;display:grid;align-items:center;padding:90px 0 70px}.eyebrow{color:var(--cyan);font-size:.82rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(2.8rem,7vw,5.7rem);line-height:1.04;letter-spacing:-.055em;margin:18px 0}.gradient{background:linear-gradient(90deg,var(--cyan),#9baeff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:650px;color:var(--muted);font-size:1.12rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{padding:12px 19px;border-radius:10px;border:1px solid #3b5275;font-weight:700}.primary{background:linear-gradient(100deg,#3bd5e8,#718bff);color:#07101e;border:0}.btn:hover{transform:translateY(-2px)}
+section{padding:76px 0;scroll-margin-top:75px}.section-head{margin-bottom:28px}.kicker{color:var(--cyan);font-size:.75rem;letter-spacing:.18em;text-transform:uppercase}.section-head h2{font-size:clamp(1.9rem,4vw,2.7rem);margin:5px 0}
+.panel,.card{background:linear-gradient(145deg,#142139,#0e1729);border:1px solid #273956;border-radius:18px;padding:26px;box-shadow:0 18px 45px #0002}.about p{color:var(--muted);max-width:850px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}.card h3{margin:0 0 8px}.card p{margin:0;color:var(--muted)}.skill{font-weight:700;color:#dce9ff}.skill:before{content:"✦";color:var(--cyan);margin-right:9px}
+.edu{max-width:620px}.edu .tag{display:inline-block;color:var(--cyan);background:#1c344c;padding:5px 10px;border-radius:30px;font-size:.78rem;margin-bottom:12px}
+.contact-line{color:var(--muted);margin:8px 0}footer{padding:28px 0;border-top:1px solid #26334c;text-align:center;color:#8495af;font-size:.88rem}
+@media(max-width:650px){nav{align-items:flex-start;flex-direction:column;padding:15px 0}.links{gap:12px}.links a{font-size:.82rem}.hero{min-height:540px;padding:70px 0}.wrap{width:min(100% - 30px,1080px)}section{padding:58px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#home">STUDENT<span>.PORTFOLIO</span></a><div class="links" aria-label="Main navigation"><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></header>
+<main>
+<section class="hero wrap" id="home"><div><div class="eyebrow">Student · Programmer · Future AI Engineer</div><h1>Learning today.<br><span class="gradient">Building tomorrow.</span></h1><p class="lead">Hello! I'm a Computer Science student interested in programming, artificial intelligence, machine learning and web development. Welcome to my portfolio.</p><div class="actions"><a class="btn primary" href="#projects">Explore projects ↗</a><a class="btn" href="#contact">Get in touch</a></div></div></section>
+<section class="wrap" id="about"><div class="section-head"><div class="kicker">01 / Introduction</div><h2>About Me</h2></div><div class="panel about"><p>I am a B.Tech student in Computer Science and Machine Learning. I enjoy exploring programming, artificial intelligence and web development, and I am continuously learning new concepts through practice and projects.</p></div></section>
+<section class="wrap" id="education"><div class="section-head"><div class="kicker">02 / Learning path</div><h2>Education</h2></div><div class="panel edu"><span class="tag">Undergraduate</span><h3>B.Tech</h3><p>Computer Science and Machine Learning</p><p style="color:var(--muted)">DR. RVR NRI University</p></div></section>
+<section class="wrap" id="skills"><div class="section-head"><div class="kicker">03 / Toolkit</div><h2>My Skills</h2></div><div class="grid"><div class="card skill">Python</div><div class="card skill">HTML</div><div class="card skill">CSS</div><div class="card skill">Basic AI and ML</div></div></section>
+<section class="wrap" id="projects"><div class="section-head"><div class="kicker">04 / Selected work</div><h2>My Projects</h2></div><div class="grid"><article class="card"><h3>Student Portfolio</h3><p>A personal website created using HTML and CSS.</p></article><article class="card"><h3>Python Programs</h3><p>Beginner-friendly Python programming projects.</p></article><article class="card"><h3>AI Learning Project</h3><p>A beginner-level project exploring artificial intelligence.</p></article></div></section>
+<section class="wrap" id="contact"><div class="section-head"><div class="kicker">05 / Say hello</div><h2>Contact</h2></div><div class="panel"><p class="contact-line">Email: yourname@gmail.com <span style="font-size:.8rem">(replace with your email)</span></p><p class="contact-line">Location: Vijayawada, Andhra Pradesh</p></div></section>
+</main>
+<footer><div class="wrap">© 2026 Student Portfolio · Built with curiosity and code.</div></footer>
+</body>
+</html>
